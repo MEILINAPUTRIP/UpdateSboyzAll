@@ -1,15 +1,17 @@
+
 {
-  "app_name": "SBOYZSUITE",
+  "enabled": true,
+  "version": "7.0",
   "versionCode": 7,
-  "versionName": "7.0",
-  "forceUpdate": false,
-  "title": "Update SBOYZSUITE Tersedia!",
-  "message": "Versi terbaru SBFAKE sudah tersedia. Silakan perbarui aplikasi.",
+  "title": "Menemukan versi baru",
+  "releaseDate": "06 DESEMBER 2026",
   "changelog": [
-    "Peningkatan stabilitas aplikasi",
-    "Optimasi performa",
-    "Perbaikan bug",
-    "Pembaruan fitur"
+    "Pembaruan tampilan SBOYZ SUITE",
+    "Pembaruan sistem download internal",
+    "Progress download APK",
+    "Perbaikan kompatibilitas Android 16",
+    "Optimasi sistem instalasi update"
   ],
-  "downloadUrl": "https://github.com/SBOYZGRABMODZ/UpdateSboyzAll/releases/download/%23fakesboyz/sboyz_suite.apk"
+  "downloadUrl": "https://github.com/SBOYZGRABMODZ/UpdateSboyzAll/releases/download/%23fakesboyz/sboyz_suite.apk",
+  "forceUpdate": false
 }
