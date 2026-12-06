@@ -1,0 +1,15 @@
+{
+  "app_name": "SBOYZSUITE",
+  "versionCode": 7,
+  "versionName": "7.0",
+  "forceUpdate": false,
+  "title": "Update SBOYZSUITE Tersedia!",
+  "message": "Versi terbaru SBFAKE sudah tersedia. Silakan perbarui aplikasi.",
+  "changelog": [
+    "Peningkatan stabilitas aplikasi",
+    "Optimasi performa",
+    "Perbaikan bug",
+    "Pembaruan fitur"
+  ],
+  "downloadUrl": "https://github.com/SBOYZGRABMODZ/UpdateSboyzAll/releases/download/%23fakesboyz/sboyz_suite.apk"
+}
